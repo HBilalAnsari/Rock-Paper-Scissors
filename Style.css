@@ -1,0 +1,95 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    text-align: center; /* Center all content */
+    font-family: Arial, sans-serif;
+}
+
+.heading{
+    background-color: rgb(125, 2, 125);
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px; /* Add spacing */
+}
+
+/* FIX: Proper image sizing */
+.choice{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Make it circular */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0; /* Optional: background */
+    border: 3px solid #ccc; /* Optional: border */
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.choice:hover {
+    transform: scale(1.1);
+    background-color: #e0e0e0;
+}
+
+/* FIX: Image sizing */
+.choice img {
+    width: 80px;  /* Control image size */
+    height: 80px; /* Control image size */
+    object-fit: contain; /* Keep aspect ratio */
+}
+
+#game{
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* More spacing */
+    margin: 30px auto; /* Center with margin */
+    padding: 20px;
+    max-width: 600px; /* Limit width */
+}
+
+/* Score board styling */
+.score-board {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 30px auto;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.score {
+    text-align: center;
+}
+
+.score p:first-child {
+    font-size: 32px;
+    color: rgb(125, 2, 125);
+}
+
+/* Message container */
+.messag-container {
+    margin: 20px auto;
+    padding: 15px;
+}
+
+#message {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(125, 2, 125);
+    background-color: #f0f0f0;
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: inline-block;
+    transform: 0.5s;
+    transition: 1.1s;
+}
+
+#message:hover {
+    transform: 0.5s;
+    transition: 1.1s;
+}
